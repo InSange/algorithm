@@ -1,0 +1,2 @@
+# Write your MySQL query statement below
+select case when a.name is null then null else a.name end as name from Employee a left join Employee b on a.id = b.managerId group by a.id having count(a.id) > 4;
