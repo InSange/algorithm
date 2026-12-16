@@ -196,6 +196,7 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 | [0620-not-boring-movies](https://github.com/InSange/algorithm/tree/master/0620-not-boring-movies) |
 | [1068-product-sales-analysis-i](https://github.com/InSange/algorithm/tree/master/1068-product-sales-analysis-i) |
 | [1148-article-views-i](https://github.com/InSange/algorithm/tree/master/1148-article-views-i) |
+| [1251-average-selling-price](https://github.com/InSange/algorithm/tree/master/1251-average-selling-price) |
 | [1280-students-and-examinations](https://github.com/InSange/algorithm/tree/master/1280-students-and-examinations) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/InSange/algorithm/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/InSange/algorithm/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
