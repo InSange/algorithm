@@ -1,18 +1,11 @@
-N = int(input())
+import sys
+input = sys.stdin.readline 
 
+N = int(input())
 dic = {}
 
-for i in range(N):
+for _ in range(N):
     name, score = input().split()
-    if name in dic:
-        dic[name] += int(score)
-    else:
-        dic[name] = int(score)
+    dic[name] = dic.get(name, 0) + int(score)
 
-flag = False
-for k, v in dic.items():
-    if v == 5:
-        flag = True
-        break;
-
-print("YES" if flag else "NO")
+print("YES" if 5 in dic.values() else "NO")
