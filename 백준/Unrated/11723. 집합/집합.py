@@ -1,29 +1,28 @@
 import sys
 input = sys.stdin.readline
+write = sys.stdout.write
 
 M = int(input())
 S = set()
+ALL_SET = set(map(str, range(1, 21)))
 
 for _ in range(M):
     cmd = input().split()
+    op = cmd[0]
 
-    if cmd[0] == 'add':
-        if int(cmd[1]) not in S:
-            S.add(int(cmd[1]))
-    elif cmd[0] == 'remove':
-        if int(cmd[1]) in S:
-            S.remove(int(cmd[1]))
-    elif cmd[0] == 'check':
-        if int(cmd[1]) in S:
-            print(1)
+    if op == "add":
+        S.add(cmd[1])
+    elif op == "remove":
+        S.discard(cmd[1])
+    elif op == "check":
+        write("1\n" if cmd[1] in S else "0\n")
+    elif op == "toggle":
+        x = cmd[1]
+        if x in S:
+            S.remove(x)
         else:
-            print(0)
-    elif cmd[0] == 'toggle':
-        if int(cmd[1]) in S:
-            S.remove(int(cmd[1]))
-        else:
-            S.add(int(cmd[1]))
-    elif cmd[0] == 'all':
-        S = set(range(1, 21))
-    elif cmd[0] == 'empty':
-        S = set()
+            S.add(x)
+    elif op == 'all':
+        S = ALL_SET.copy()
+    else:
+        S.clear()
