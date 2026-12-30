@@ -219,6 +219,7 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 | [1251-average-selling-price](https://github.com/InSange/algorithm/tree/master/1251-average-selling-price) |
 | [1280-students-and-examinations](https://github.com/InSange/algorithm/tree/master/1280-students-and-examinations) |
 | [1321-restaurant-growth](https://github.com/InSange/algorithm/tree/master/1321-restaurant-growth) |
+| [1327-list-the-products-ordered-in-a-period](https://github.com/InSange/algorithm/tree/master/1327-list-the-products-ordered-in-a-period) |
 | [1341-movie-rating](https://github.com/InSange/algorithm/tree/master/1341-movie-rating) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/InSange/algorithm/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1484-group-sold-products-by-the-date](https://github.com/InSange/algorithm/tree/master/1484-group-sold-products-by-the-date) |
