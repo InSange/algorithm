@@ -13,11 +13,11 @@ ans = 0
 while left <= right:
     mid = (left + right) // 2
 
-    sum = 0
+    total = 0
     for i in l:
-        sum += (i - mid) if i > mid else 0
+        total += (i - mid) if i > mid else 0
 
-    if sum >= M:
+    if total >= M:
         ans = mid
         left = mid + 1
     else:
